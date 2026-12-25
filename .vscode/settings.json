@@ -1,0 +1,13 @@
+{
+    "emmet.includeLanguages": {
+        "pyx": "html"
+    },
+    "emmet.syntaxProfiles": {
+        "Python XML" : "html"
+    },
+    "python.analysis.inlayHints.functionReturnTypes": true,
+    "python.analysis.inlayHints.variableTypes": true,
+    "files.exclude": {
+        "tests/src/**/*.py" : false
+    }
+}

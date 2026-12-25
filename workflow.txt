@@ -1,0 +1,27 @@
+So....
+
+Whatever pyx things are there or html things are there (in the future)
+
+We will first load the dom tree (with stylesheets loaded and initial styles set)
+
+Then we will 'link' the dom with the rendertree. i.e we create the rendernodes needed and add references
+
+Basically almost everythign from mypygui will be copied here
+
+Just the compositing part will be a little different
+
+NOTE: The render node will contain reference to qtobject required
+
+Most will link to the qgrphics item
+
+Overflowed items will be linked to the qgraphics view node
+
+Also custom qtwidgets can be linked if needed (allow for easy mutability of layout and render functions so that we can 'tie' in extra characteristics)
+
+
+Then the renderloop layoutloop etc. will be exactly the same as mypygui
+
+NOTE: Yes we will face some issues, thinking about it now isnt going to help.
+Write the code and fix the bugs as they appear
+
+Dont think about painting while writing layout, yes you will be redundant but atleast you will work
